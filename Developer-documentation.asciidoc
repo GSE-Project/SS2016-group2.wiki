@@ -28,6 +28,12 @@
 ionic serve
 ----
 
+== Useful commands:
+Create a new page:
+----
+ionic generate page nameOfThePage --v2 --ts
+----
+
 == Example file structure
 
 The development-related files are in the app folder.
