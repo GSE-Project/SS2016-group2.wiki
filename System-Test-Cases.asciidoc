@@ -5,6 +5,8 @@
 |Use Cases|Function Being Tested|Input	|Expected Output|Test execution documentation
 |IC_C1	  |SF_C10				|Automatic Event|List of Stops is shown to the user|
 |		  |SF_C9				|Stop ID		|List of Lines and their arrival at the current stop is shown|
+|			|SF_C9 (invalid Stop ID)	|Stop ID |Notification is shown to the user|
+|			|SF_C9 (no Stop ID)	|Stop ID | Error messages
 |IC_C2	  |SF_C2				|Bus ID 		|Show color, picture, seats, position of the bus|
 |		  |SF_C2 (no data recieved)|Automatic Event|Notification is shown to the user|
 |IC_C3	  |SF_C1 (initial)		|Bus ID|Bus position is shown to the user|
