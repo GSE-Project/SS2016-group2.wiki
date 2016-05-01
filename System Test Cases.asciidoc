@@ -1,22 +1,19 @@
 = System Test Cases for the Citizen App =
 
 [width="100%", options="header"]
-|===============================
-|ID	|SF_C0
-|1 	|No internet connection
-|	|Notification to user
-|===============================
+|===============================================
+|ID	|SF_C0	|Passed if
+|1 	|No internet connection|Notification to user
+|===============================================
 
 [width="100%", options="header"]
-|=====================================
-|ID	|SF_C1
-|1	|Initial request
-|	|Bus position is shown to the user
-|2	|Subsequent resuqest
-|2.1|From the +Stop Information+ screen
-|2.2|From the +Bus Information+ screen
-|	|Bus position is shown to the user
-|=====================================
+|=========================================================
+|ID	|SF_C1	|Passed if
+|1	|Initial request|Bus position is shown to the user
+|2	|Subsequent resuqest|Bus position is shown to the user
+|2.1|From the +Stop Information+ screen|
+|2.2|From the +Bus Information+ screen|
+|=========================================================
 
 [width="100%", options="header"]
 |===============================
