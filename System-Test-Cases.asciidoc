@@ -7,10 +7,10 @@
 |		  |SF_C9				|Stop ID		|List of Lines and their arrival at the current stop is shown|
 |IC_C2	  |SF_C2				|Bus ID 		|Show color, picture, seats, position of the bus|
 |		  |SF_C2 (no data recieved)|Automatic Event|Notification is shown to the user|
-|IC_C3	  |SF_C1 (initial)		|Automatic Event|Bus position is shown to the user|
-|		  |SF_C1 (subsequent)	|Automatic Event|Bus position is shown to the user|
-|		  |SF_C1 (no data recieved)|Automatic Event|Notification is shown to the user|
-|		  |SF_C2 (initial)		|Automatic Event|Bus delay (if any) is shown to the user|
-|		  |SF_C2 (subsequent)	|Automatic Event|Bus delay (if any) is shown to the user|
-|		  |SF_C2 (no data recieved)|Automatic Event|Notification is shown to the user|
+|IC_C3	  |SF_C1 (initial)		|Bus ID|Bus position is shown to the user|
+|		  |SF_C1 (subsequent)	|Bus ID|Bus position is shown to the user|
+|		  |SF_C1 (no data recieved)|Bus ID|Notification is shown to the user|
+|		  |SF_C2 (initial)		|Bus ID|Bus delay (if any) is shown to the user|
+|		  |SF_C2 (subsequent)	|Bus ID|Bus delay (if any) is shown to the user|
+|		  |SF_C2 (no data recieved)|Bus ID|Notification is shown to the user|
 |===============================================================================================================
