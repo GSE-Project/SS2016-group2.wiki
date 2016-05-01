@@ -28,10 +28,14 @@
 ionic serve
 ----
 
-== Useful commands:
+== Useful tips:
 Create a new page:
 ----
 ionic generate page nameOfThePage --v2 --ts
+----
+Change the device:
+----
+http://YOUR_IP:8100/?ionicplatform=android | ios
 ----
 
 == Example file structure
