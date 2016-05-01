@@ -3,7 +3,13 @@
 [width="100%", options="header"]
 |===============================================================================================================
 |Use Cases|Function Being Tested|Input	|Expected Output|Test execution documentation
-|		  |SF_C1 (initial)		|Automatic Event|Bus position is shown to the user|
+|IC_C1	  |SF_C10				|Automatic Event|List of Stops is shown to the user|
+|		  |SF_C9				|Stop ID		|List of Lines and their arrival at the current stop is shown|
+|IC_C2	  |SF_C2				|Bus ID 		|Show color, picture, seats, position of the bus|
+|IC_C3	  |SF_C1 (initial)		|Automatic Event|Bus position is shown to the user|
 |		  |SF_C1 (subsequent)	|Automatic Event|Bus position is shown to the user|
 |		  |SF_C1 (no data recieved)|Automatic Evenet|Notification is shown to the user|
+|		  |SF_C2 (initial)		|Automatic Event|Bus delay (if any) is shown to the user|
+|		  |SF_C2 (subsequent)	|Automatic Event|Bus delay (if any) is shown to the user|
+|		  |SF_C2 (no data recieved)|Automatic Evenet|Notification is shown to the user|
 |===============================================================================================================
