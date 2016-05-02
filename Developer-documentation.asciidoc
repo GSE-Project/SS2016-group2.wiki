@@ -95,3 +95,15 @@ We use Git Flow in this repository. The main branch is therefore NOT meant for d
 . _releases/_ contains branches for release preparations. This won't be very important for us.
 
 We recommend to use _Sourcetree_ as git client since Git Flow is implemented in it. If you create a new branch you should always use a descriptive name.
+
+== Example Interface
+----
+interface ClockInterface {
+    currentTime: Date;
+    /**
+    * @param d      Comment for parameter ´d´.
+    * @returns      Comment for special return value.
+    */
+    setTime(d: Date):number;
+}
+----
