@@ -85,3 +85,13 @@ Some files and folders are omitted for brevity.
      │   └── pages                     // Folder containing the HTML files of the pages.
      └── index.html         // Index.html file, the entry point to our application.
 ----
+== Git Branches ==
+
+We use Git Flow in this repository. The main branch is therefore NOT meant for development. In the main branch only working Snapshots or releases should be commited. Git Flow gives us several branches to work with.
+
+. _develop_ branch is used for the main development work. A priori all developers should commit to this branch. If necessary you can create an own branch for your work. The name of that branch should look like _devName_.
+. _feature/_ is a branch container for branches in that new features are developed. Each branch is named like _feature/name_.
+. _hotfix/_ branch is a container for important bug fixes. There can only be one open at each time. A hotfix branch is closed when it is merged into _develop_.
+. _releases/_ contains branches for release preparations. This won't be very important for us.
+
+We recommend to use _Sourcetree_ as git client since Git Flow is implemented in it. If you create a new branch you should always use a descriptive name.
