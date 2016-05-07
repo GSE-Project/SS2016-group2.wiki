@@ -107,3 +107,26 @@ interface ClockInterface {
     setTime(d: Date):number;
 }
 ----
+
+== Testing server
+@skaldo has developed a mock server that can help us with testing of the application. This server is located in
+----
+/RestServer
+----
+= How to use it?
+First of all
+----
+cd to RestServer
+----
+Run
+----
+npm install
+----
+As soon as the npm dependencies get installed, you can use the mock server by running this command:
+----
+node index.js
+----
+It is possible to change the iteration as well as port using following params:
+----
+node index.js -p 8080 -i 2
+----
