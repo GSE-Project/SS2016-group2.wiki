@@ -96,7 +96,7 @@ We use Git Flow in this repository. The main branch is therefore NOT meant for d
 
 We recommend to use _Sourcetree_ as git client since Git Flow is implemented in it. If you create a new branch you should always use a descriptive name.
 
-== Example Interface
+== Example Interface ==
 ----
 interface ClockInterface {
     currentTime: Date;
@@ -108,25 +108,26 @@ interface ClockInterface {
 }
 ----
 
-== Testing server
-@skaldo has developed a mock server that can help us with testing of the application. This server is located in
+== Testing server ==
+@skaldo has developed a mock server that can help us with testing of the application. This server is located in:
 ----
-/RestServer
+ /RestServer
+
 ----
-= How to use it?
+
+=== How to use it? ===
 First of all
-----
-cd to RestServer
-----
+
+ cd RestServer
+
 Run
-----
-npm install
-----
+
+ npm install
+
 As soon as the npm dependencies get installed, you can use the mock server by running this command:
-----
-node index.js
-----
+
+ node index.js
+
 It is possible to change the iteration as well as port using following params:
-----
-node index.js -p 8080 -i 2
-----
+
+ node index.js -p 8080 -i 2
