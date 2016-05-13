@@ -1,0 +1,1 @@
+Here the map component structure will be documented.
