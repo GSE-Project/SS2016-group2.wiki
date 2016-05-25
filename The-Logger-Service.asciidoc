@@ -1,0 +1,49 @@
+= The Logger Service
+
+== Purpose
+As documented in Issue 53 none of the existing logger frameworks for Typescript works in our project. So we simply wrote our own.
+
+== Usage
+The logger uses a factory to be instanciated. The `LoggerFactory` is an *injectable* service that creates a `Logger` object for each caller. 
+
+The `Logger` knows 4 log levels
+
+* `'debug'`
+* `'info'`
+* `'warn'`
+* `'error'`  
+
+When a log method is called the `Logger` passes the following string to the console:
+`[${log_lvl}]@${identifier}: ${log_msg}`
+
+With the `Logger` two new entries in the configuration are introduced:
+
+*  `log_lvl:string`
+. values are the 4 log levels above
+. logs with a lower level as the one in the configuration aren't displayed (e.g. is the configured level 'warn' neither `logger.info()` nor `logger.debug()` messages will be displayed)
+* `log_pretty_print:boolean`
+. true:
+.. `'debug'` is printed green
+.. `'info'` is printed black
+.. `'warn'` is printed yellow
+.. `'error'` is printed red
+.. This works only in modern browsers like Chrome or Firefox
+. false: everything is printed normally. Used for old browsers or in the test runs
+
+== API 
+[source, typescript]
+```
+import {Logger, LoggerFactory} from './path/to/providers/logger/Logger';
+
+class someClass{
+
+    private logger:Logger;
+    constructor(private loggerFactory:LoggerFactory){
+        this.logger = this.loggerFactory.getLogger('identifier_of_someClass');
+    }
+
+    method(){
+        this.logger.info('Here something happend');
+    }
+}
+```
