@@ -41,7 +41,7 @@ The usage of `{}` in URLs symolizes passed data. i.e.`http://host/data?x={y}` wo
 ----
 <1> Although a fixed point in time is specified, the `pickUpTime` represents a time intervall. It's length has yet to be agreed upon.
 <2> The determination of the location is up to Group 2
-<3> Should be **uniue** and invariant under application/device restarts
+<3> Should be **unique** and invariant under application/device restarts
 <4> Important to the driver
 <5> The assistance is coded via numbers, e.g: "wheelchair" -> 1, "Help with luggage" -> 2 and so on. The exact list is to be published on the server github wiki. The list is binding to all groups
 
