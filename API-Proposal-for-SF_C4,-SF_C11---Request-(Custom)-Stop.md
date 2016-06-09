@@ -1,21 +1,21 @@
 ### SF_C4
-**Url:**        ```/requestStop```
+**Url:**        ```/request/stop```
 
 **Method:**     ```POST```
 
 **Payload:**
 ```
 {
-    scheduleId: number, // I saw that you use IDs for the schedules. It would be grate to provide these to us too.
+    scheduleId: number,
     stopId: number,
-    numberOfPersons: number, // This would be optional for the future
+    numberOfPersons: number, // Optional for Iteration 3 but should be present in Iteration 4
     deviceID: string // Id of the device. You could use it to undo the requestStop
 }
 ```
 
 ### SF_C11
 
-**Url:**       ```/requestCustomStop```
+**Url:**       ```/request/stop/custom```
 
 **Method:**     ```POST```
 
@@ -23,10 +23,26 @@
 ```
 {
     lineId: number,
-    time: date, // Or timestamp. Based on the preference of G1
+    time: number,
     location: GeoJSONPoint,
-    numberOfPersons: number, // This would be optional for the future
+    numberOfPersons: number, // Optional for Iteration 3 but should be present in Iteration 4
     deviceID: string // Id of the device. You could use it to undo the requestStop
+}
+```
+
+### SF_C12
+
+Will return the state of the **last** send request of ${device_id}. This may be optional for Iteration 3 but should be present in Iteration 4
+
+**Url:**     ```/resquest/stop/status/${device_id}```
+
+**Method:**	 ```GET```
+
+**Payload**
+```
+{
+	request: 'accepted'|'declined'|'unknown',
+	reason?: string
 }
 ```
 
@@ -35,11 +51,11 @@
 
 **HTTP Code:** ```200 OK```
 
-**Payload:** The same as the request + some id of the saved request (if you store any)
+**Payload:** The same as the request + some id of the saved request (if you store any) // @GSE-Project/group1 please tell us if you do
 
 #### Request couldn't be stored:
 
-**HTTP Code:** ```TODO: find suitable one```
+**HTTP Code:** ```555``` 
 
 **Payload:** Server exception why the request couldn't be processed
 
@@ -48,6 +64,11 @@
 
 **Status:** _ic/waiting for review_
 
-**Reviewed:** @sholzer?
+**Reviewed:** @sholzer
+**Reviewers Notes**
+- ```555``` is an arbitrary _HTTP Server Error_ code with no official meaning (although otherwise used the 4xx codes represent only errors on the client site). 
+- We already handled the convsersion from the timestamps to Date objects. So it's no problem for us to retrieve timestamps
+- Added #SF_C12 needs to be defined in the documentation
+- Clearified some questions
 
-**Review Status:** _ic_
+**Review Status:** _done_
